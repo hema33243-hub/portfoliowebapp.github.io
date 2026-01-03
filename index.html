@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Bachu Hema</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+  >
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      min-height: 100vh;
+      scroll-behavior: smooth;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: linear-gradient(90deg, #4b0082, #1e90ff);
+      backdrop-filter: blur(10px);
+    }
+
+    .navbar .nav-link,
+    .navbar-brand {
+      color: #ffffff !important;
+      font-weight: 500;
+    }
+
+    /* Home section */
+    #home {
+      background: linear-gradient(135deg, #7f00ff, #00c6ff);
+      color: white;
+      margin-bottom: 0;
+    }
+
+    /* Glass sections */
+    #about-section,
+    #skills-section,
+    #contact {
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      color: #000;
+    }
+
+    /* Progress bars */
+    .progress {
+      height: 22px;
+      border-radius: 20px;
+    }
+
+    .progress-bar {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      border: none;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+      transform: scale(1.05);
+      transition: 0.3s;
+    }
+
+    /* Fade animation */
+    .fade-section {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .fade-section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <a class="navbar-brand" href="#">Hema</a>
+
+  <button
+    class="navbar-toggler"
+    type="button"
+    data-toggle="collapse"
+    data-target="#navbarSupportedContent"
+  >
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav ml-auto">
+      <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#about-section">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="#skills-section">Skills</a></li>
+      <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Home -->
+<div id="home" class="jumbotron text-center">
+  <h1 class="display-4">Bachu Hema</h1>
+  <p class="lead">
+    A passionate Computer Science undergraduate skilled in Python, Flask,
+    and data-driven application development.
+  </p>
+  <hr>
+  <p>Learning • Building • Innovating</p>
+  <a
+    class="btn btn-primary btn-lg"
+    href="https://www.linkedin.com/in/hemasri-reddy-01aa3531b/"
+    target="_blank"
+  >
+    LinkedIn
+  </a>
+</div>
+
+<!-- About -->
+<div class="container mb-5 fade-section" id="about-section">
+  <div class="row align-items-center">
+    <div class="col-md-4 text-center">
+      <img src="images/image.png"
+           class="img-fluid rounded-circle"
+           width="200"
+           alt="Hema Profile">
+    </div>
+    <div class="col-md-8">
+      <h3>About Me</h3>
+      <p>
+        Skilled in programming, data analysis, and AI concepts with hands-on
+        experience through internships and real-world projects.
+      </p>
+      <a href="https://github.com/hema33243-hub"
+         class="btn btn-dark"
+         target="_blank">GitHub</a>
+    </div>
+  </div>
+</div>
+
+<!-- Skills -->
+<div class="container mb-5 fade-section" id="skills-section">
+  <h3 class="text-center mb-4">Skills</h3>
+
+  <h5>Python</h5>
+  <div class="progress mb-3">
+    <div class="progress-bar progress-bar-striped progress-bar-animated"
+         style="width:85%"></div>
+  </div>
+
+  <h5>Java</h5>
+  <div class="progress mb-3">
+    <div class="progress-bar progress-bar-striped progress-bar-animated"
+         style="width:65%"></div>
+  </div>
+
+  <h5>Artificial Intelligence</h5>
+  <div class="progress">
+    <div class="progress-bar progress-bar-striped progress-bar-animated"
+         style="width:75%"></div>
+  </div>
+</div>
+
+<!-- Contact -->
+<div class="container mb-5 fade-section" id="contact">
+  <h3>Contact Me</h3>
+  <p>If you want to connect, please fill out the form below:</p>
+
+  <form action="https://formspree.io/f/xvzoeblo" method="POST">
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" name="name" class="form-control" required>
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" name="email" class="form-control" required>
+    </div>
+
+    <div class="form-group">
+      <label>Message</label>
+      <textarea name="message" class="form-control" rows="3"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Phone</label>
+      <input type="tel" name="phone" class="form-control">
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+</div>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Scroll Animation -->
+<script>
+  const sections = document.querySelectorAll('.fade-section');
+
+  const revealOnScroll = () => {
+    sections.forEach(section => {
+      const sectionTop = section.getBoundingClientRect().top;
+      const triggerPoint = window.innerHeight - 100;
+
+      if (sectionTop < triggerPoint) {
+        section.classList.add('show');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+</script>
+
+</body>
+</html>
+    
+    
